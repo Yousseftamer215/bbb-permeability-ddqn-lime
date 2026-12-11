@@ -1,0 +1,199 @@
+compound,bbb_label,difficulty,chosen_action,top1_feature,top1_weight,top2_feature,top2_weight,top3_feature,top3_weight
+66104-22-1,1,0.324,Plo-Dmd,passive_permeability,0.0103,opening_level,-0.005,damage,-0.0033
+chembl68445,1,0.706,Pmd-Dlg,passive_permeability,0.0555,opening_level,0.0141,time_frac,-0.0133
+oxycodone,1,0.38,Plo-Dsh,passive_permeability,0.015,opening_level,-0.0134,time_frac,0.0117
+zolpidem,1,0.553,Pmd-Dmd,opening_level,0.0094,passive_permeability,0.0076,damage,0.0025
+sr-4688,1,0.454,Pmd-Dmd,opening_level,0.0089,passive_permeability,0.0069,delivered,0.0026
+141060-39-1,1,0.301,Plo-Dsh,time_frac,0.0188,opening_level,-0.0125,passive_permeability,0.0122
+cortisol,1,0.477,Pmd-Dmd,opening_level,0.0086,passive_permeability,0.0065,TPSA,-0.0028
+4-fluoropaclitaxel,1,0.357,Plo-Dsh,time_frac,0.0151,passive_permeability,0.0133,opening_level,-0.0084
+pac-1,1,0.462,Pmd-Dmd,opening_level,0.0093,passive_permeability,0.0071,damage,0.0022
+chembl243790,1,0.683,Pmd-Dlg,passive_permeability,0.0559,opening_level,0.0122,damage,0.0097
+nor-1-chlorpromazine,1,0.01,WAIT,passive_permeability,0.0661,opening_level,-0.0199,time_frac,0.0148
+loreclezole,1,0.33,Plo-Dmd,passive_permeability,0.0098,opening_level,-0.0046,NumHAcceptors,0.0034
+"8-[4-(5-(123i)iodanylthiophen-2-yl)-4-oxobutyl]-3-methyl-1-phenyl-1,3,8-triazaspiro[4.5]decan-4-one",1,0.486,Pmd-Dmd,opening_level,0.0089,passive_permeability,0.0065,NumHDonors,-0.003
+terbinafine,1,0.389,Pmd-Dmd,opening_level,0.0091,damage,0.0025,delivered,0.0024
+codeine,1,0.251,Plo-Dsh,passive_permeability,0.0396,time_frac,0.0164,opening_level,-0.0089
+valproate,1,0.471,Pmd-Dmd,opening_level,0.0096,passive_permeability,0.0074,delivered,0.003
+s118,1,0.436,Pmd-Dmd,opening_level,0.0092,NumHDonors,-0.0027,delivered,0.0026
+1-bromopropane (n- propylbromide),1,0.333,Pmd-Dmd,opening_level,0.0091,delivered,0.0031,damage,0.0026
+chlorpheniramine,1,0.01,WAIT,passive_permeability,0.0633,opening_level,-0.0243,time_frac,0.0162
+tertbutylchlorambucil,1,0.119,WAIT,passive_permeability,0.0667,opening_level,-0.0207,damage,-0.0144
+"(2r)-n-(2,6-dichlorophenyl)-2,5-dihydro-1h-imidazol-2-amine",1,0.38,Pmd-Dmd,opening_level,0.009,delivered,0.0032,damage,0.0023
+beta-oxycodol,1,0.589,Pmd-Dlg,opening_level,0.0168,passive_permeability,0.012,time_frac,-0.0116
+dcka,0,0.803,Phi-Dlg,passive_permeability,0.0601,time_frac,-0.0105,damage,0.0068
+chembl515025,1,0.304,Plo-Dsh,time_frac,0.0186,passive_permeability,0.0131,opening_level,-0.0116
+bremazocine,1,0.236,Plo-Dsh,passive_permeability,0.0384,time_frac,0.0155,opening_level,-0.0094
+alovudine ,1,0.589,Pmd-Dlg,passive_permeability,0.0109,opening_level,0.0104,time_frac,-0.01
+nsc169534,1,0.656,Pmd-Dlg,passive_permeability,0.0555,opening_level,0.012,time_frac,-0.0114
+aciclovir,1,0.647,Pmd-Dlg,passive_permeability,0.0558,time_frac,-0.0123,damage,0.0107
+paraxanthine,1,0.395,Plo-Dsh,time_frac,0.0173,passive_permeability,0.0118,damage,-0.0103
+proc-19m,1,0.706,Pmd-Dlg,passive_permeability,0.0581,time_frac,-0.0132,damage,0.0116
+"9h-xanthene-9-carboxamide, n-[2-(1-methylethyl)-2h-tetrazol-5-yl]-",1,0.448,Pmd-Dmd,opening_level,0.0089,passive_permeability,0.0063,NumHDonors,-0.0024
+cogoxin,0,0.765,Pmd-Dlg,passive_permeability,0.0562,time_frac,-0.0132,opening_level,0.0119
+chembl190860,1,0.354,Pmd-Dmd,opening_level,0.0087,delivered,0.0032,damage,0.0027
+21571-08-4,1,0.274,Plo-Dsh,passive_permeability,0.0389,time_frac,0.0138,opening_level,-0.0121
+pfizer compound 16,1,0.477,Pmd-Dmd,opening_level,0.009,passive_permeability,0.0069,damage,0.0027
+bbcpd12 (cimetidine derivative) (skb15),1,0.609,Pmd-Dmd,opening_level,0.009,passive_permeability,0.0076,damage,0.003
+s113 amitryptalline,1,0.169,Plo-Dsh,passive_permeability,0.0393,time_frac,0.0141,opening_level,-0.0126
+haloperidol,1,0.03,WAIT,passive_permeability,0.064,opening_level,-0.0223,time_frac,0.0158
+b-096,1,0.501,Pmd-Dmd,opening_level,0.0087,passive_permeability,0.0072,delivered,0.0025
+( + )-4-fluorotranylcypromine,1,0.174,Plo-Dsh,passive_permeability,0.0384,time_frac,0.0151,opening_level,-0.0138
+s123,1,0.142,WAIT,passive_permeability,0.0665,opening_level,-0.0228,damage,-0.0156
+cube-10,0,0.859,Phi-Dlg,passive_permeability,0.0609,time_frac,-0.0113,damage,0.008
+dextromethorphan,1,0.407,Pmd-Dmd,opening_level,0.0102,delivered,0.0022,damage,0.0018
+camptothecin,1,0.498,Pmd-Dmd,opening_level,0.0091,passive_permeability,0.0069,NumHDonors,-0.0024
+compound-4h,1,0.427,Pmd-Dmd,opening_level,0.0092,damage,0.0024,MolWt,-0.0012
+lorazepam,1,0.283,Plo-Dsh,passive_permeability,0.0391,time_frac,0.0172,opening_level,-0.0108
+schembl11119364,1,0.512,Pmd-Dmd,opening_level,0.0083,passive_permeability,0.0067,delivered,0.0031
+(r)-propylhexedrine,1,0.095,WAIT,passive_permeability,0.0649,opening_level,-0.02,time_frac,0.0144
+chembl1935437,1,0.298,Plo-Dsh,passive_permeability,0.0364,time_frac,0.0163,opening_level,-0.0129
+gw406381,1,0.36,Plo-Dmd,passive_permeability,0.0109,opening_level,-0.0067,damage,-0.002
+escitalopram,1,0.521,Pmd-Dmd,opening_level,0.0097,passive_permeability,0.0067,TPSA,0.0028
+talsupram,1,0.348,Pmd-Dmd,opening_level,0.0084,delivered,0.0039,TPSA,0.002
+pfizer compound 24,1,0.23,Plo-Dsh,passive_permeability,0.0399,time_frac,0.016,opening_level,-0.0118
+"alfentanil, rapifen",1,0.621,Pmd-Dlg,damage,0.0126,time_frac,-0.0108,passive_permeability,0.0102
+etoprine,1,0.221,Plo-Dsh,passive_permeability,0.0383,time_frac,0.0139,opening_level,-0.0115
+chebi: 338961,1,0.283,Plo-Dsh,passive_permeability,0.038,time_frac,0.0151,opening_level,-0.0116
+cyanidin 3-o-glucoside,1,0.368,Plo-Dsh,passive_permeability,0.0149,opening_level,-0.011,time_frac,0.0107
+ro 64-0802,0,0.988,Phi-Dlg,passive_permeability,0.0621,time_frac,-0.0129,damage,0.0096
+u 88703,1,0.454,Pmd-Dmd,opening_level,0.0094,passive_permeability,0.0072,damage,0.0029
+fluoroethylflumazenil f-18,1,0.454,Pmd-Dmd,opening_level,0.008,passive_permeability,0.0069,damage,0.0024
+ibuprofen ,1,0.471,Pmd-Dmd,opening_level,0.0101,passive_permeability,0.0067,delivered,0.0025
+1-(8-fluorooctyl)-2-nitroimidazole (fon),1,0.462,Pmd-Dmd,opening_level,0.0093,passive_permeability,0.0069,NumHDonors,-0.0024
+nitrofurantoin,0,0.99,Phi-Dlg,passive_permeability,0.0611,time_frac,-0.0088,damage,0.0081
+mchr antagonist 23c,1,0.174,Plo-Dsh,passive_permeability,0.039,time_frac,0.0171,opening_level,-0.0128
+"tramiprosate, alzhemed",1,0.53,Pmd-Dmd,opening_level,0.0097,passive_permeability,0.0065,damage,0.0029
+cube-2,0,0.859,Phi-Dlg,passive_permeability,0.0597,time_frac,-0.0116,damage,0.008
+ivermectin,1,0.706,Pmd-Dlg,passive_permeability,0.0562,time_frac,-0.0115,damage,0.0103
+nicotine,1,0.342,Plo-Dsh,time_frac,0.0142,passive_permeability,0.013,opening_level,-0.0111
+151-83-7,1,0.442,Pmd-Dmd,opening_level,0.0088,passive_permeability,0.0079,delivered,0.0028
+yg19,0,0.794,Phi-Dlg,passive_permeability,0.0588,time_frac,-0.0119,damage,0.0071
+chembl2024515,1,0.119,WAIT,passive_permeability,0.066,opening_level,-0.0208,damage,-0.0127
+bromocytisine,1,0.427,Pmd-Dmd,opening_level,0.0093,NumHDonors,-0.0028,TPSA,0.0027
+4-boronophenylalanine,1,0.398,Pmd-Dmd,opening_level,0.0097,NumHDonors,0.0029,delivered,0.0028
+methamphetamine (pervertin),1,0.148,WAIT,passive_permeability,0.0636,opening_level,-0.0243,time_frac,0.0162
+risperidone,1,0.412,Pmd-Dmd,opening_level,0.0087,delivered,0.0026,NumHDonors,-0.0024
+145742-22-9,1,0.154,Plo-Dsh,passive_permeability,0.0364,time_frac,0.0151,opening_level,-0.0129
+minaprine,1,0.324,Plo-Dsh,time_frac,0.0139,passive_permeability,0.013,opening_level,-0.0118
+chembl506480,1,0.271,Plo-Dmd,passive_permeability,0.0226,opening_level,-0.0059,NumHAcceptors,0.0033
+nan,1,0.627,Pmd-Dmd,opening_level,0.0089,passive_permeability,0.0075,delivered,0.0031
+dpdpe,1,0.501,Pmd-Dmd,opening_level,0.0087,passive_permeability,0.0075,TPSA,-0.0034
+nan,1,0.512,Pmd-Dmd,opening_level,0.0097,passive_permeability,0.0068,damage,0.0025
+oseltamivir,1,0.706,Pmd-Dlg,passive_permeability,0.056,time_frac,-0.0119,opening_level,0.0114
+34933-06-7,1,0.324,Plo-Dsh,time_frac,0.0169,passive_permeability,0.0119,opening_level,-0.0096
+tetrachloroethylene,1,0.304,Plo-Dsh,time_frac,0.0158,passive_permeability,0.0148,opening_level,-0.0137
+schembl18653512,1,0.154,Plo-Dsh,passive_permeability,0.0372,time_frac,0.0136,opening_level,-0.0099
+l-dideoxyinosine,0,0.794,Phi-Dlg,passive_permeability,0.059,time_frac,-0.0115,damage,0.0077
+scopolamide (scopolamine),1,0.345,Plo-Dsh,time_frac,0.0145,passive_permeability,0.0133,opening_level,-0.0109
+2-o-methyl-paf (c),1,0.618,Pmd-Dmd,opening_level,0.0091,passive_permeability,0.0068,delivered,0.0032
+itraconazole,1,0.6,Pmd-Dlg,opening_level,0.0123,time_frac,-0.0112,damage,0.0099
+5-hydroxytryptamine (5-ht) receptor ligand 1b,1,0.236,Plo-Dsh,passive_permeability,0.0391,time_frac,0.0155,opening_level,-0.0122
+morphine-6-glucuronide,0,0.99,Phi-Dlg,passive_permeability,0.0632,time_frac,-0.0108,damage,0.0075
+sb-277011a,1,0.248,Plo-Dsh,passive_permeability,0.0377,time_frac,0.0141,opening_level,-0.0111
+ridogrel,1,0.706,Pmd-Dlg,passive_permeability,0.0564,opening_level,0.0099,time_frac,-0.0091
+hydroxyzine,1,0.295,Plo-Dsh,passive_permeability,0.039,time_frac,0.0157,opening_level,-0.012
+climazolam,1,0.195,Plo-Dsh,passive_permeability,0.0383,time_frac,0.0157,opening_level,-0.0137
+carteolol,1,0.53,Pmd-Dmd,opening_level,0.0089,passive_permeability,0.0071,damage,0.003
+n-methylspiperone,1,0.277,Plo-Dsh,passive_permeability,0.0383,time_frac,0.0152,opening_level,-0.0113
+methamphetamine,1,0.13,WAIT,passive_permeability,0.0627,opening_level,-0.0223,damage,-0.0124
+didanosine,0,0.794,Phi-Dlg,passive_permeability,0.0617,time_frac,-0.0123,damage,0.0056
+ml,1,0.301,Plo-Dsh,opening_level,-0.0163,passive_permeability,0.0144,time_frac,0.0141
+loperamide(1+),1,0.186,Plo-Dsh,passive_permeability,0.0382,time_frac,0.017,opening_level,-0.0127
+topiramate,1,0.433,Plo-Dsh,time_frac,0.0147,passive_permeability,0.013,opening_level,-0.0121
+bmsp,1,0.574,Pmd-Dmd,opening_level,0.0087,passive_permeability,0.0064,delivered,0.0025
+trifluopromazine,1,0.01,WAIT,passive_permeability,0.0664,opening_level,-0.0236,damage,-0.0169
+4-epiminocycline,1,0.565,Pmd-Dmd,opening_level,0.009,passive_permeability,0.0064,damage,0.003
+topotecan,1,0.536,Pmd-Dmd,opening_level,0.0089,passive_permeability,0.0068,damage,0.0026
+107447-22-3,1,0.489,Pmd-Dmd,opening_level,0.0089,passive_permeability,0.0067,delivered,0.0032
+pk 11195,1,0.271,Plo-Dsh,passive_permeability,0.038,time_frac,0.0174,opening_level,-0.0147
+1225-64-5,1,0.01,WAIT,passive_permeability,0.0661,opening_level,-0.0236,time_frac,0.0134
+anabet,1,0.692,Pmd-Dlg,passive_permeability,0.0584,time_frac,-0.0104,damage,0.0097
+mesoridazine,1,0.518,Pmd-Dmd,opening_level,0.0094,passive_permeability,0.0065,delivered,0.0028
+nan,0,0.774,Pmd-Dlg,passive_permeability,0.0567,time_frac,-0.0127,opening_level,0.0109
+isopentylacetate ,1,0.251,Plo-Dsh,passive_permeability,0.0377,time_frac,0.0155,opening_level,-0.0131
+quercetin,0,0.912,Phi-Dlg,passive_permeability,0.0613,time_frac,-0.009,damage,0.0067
+d-phenylalanine-l-proline,1,0.647,Pmd-Dlg,passive_permeability,0.0569,damage,0.0117,time_frac,-0.0103
+chembl195725,1,0.577,Pmd-Dmd,opening_level,0.01,passive_permeability,0.0072,NumHDonors,0.0031
+sabeluzole,1,0.183,Plo-Dsh,passive_permeability,0.0378,time_frac,0.0183,opening_level,-0.0132
+levodopa,1,0.647,Pmd-Dlg,passive_permeability,0.0576,opening_level,0.012,time_frac,-0.0115
+l-hyoscyamine,1,0.43,Pmd-Dmd,opening_level,0.0089,damage,0.0024,NumHDonors,-0.002
+probenecid,1,0.53,Pmd-Dmd,opening_level,0.0097,passive_permeability,0.0069,NumHDonors,-0.0025
+compound 3a [pmid: 16099654],1,0.53,Pmd-Dmd,opening_level,0.01,passive_permeability,0.0073,damage,0.0036
+epinastine,1,0.459,Pmd-Dmd,opening_level,0.0096,passive_permeability,0.007,NumHDonors,-0.0028
+y30,1,0.548,Pmd-Dmd,opening_level,0.0097,passive_permeability,0.0066,NumHDonors,0.0042
+"1,1,1-trichloro-2-fluoroethane",1,0.389,Pmd-Dmd,opening_level,0.0089,delivered,0.0026,TPSA,0.0023
+sulforidazine,1,0.354,Plo-Dsh,time_frac,0.0159,passive_permeability,0.0137,opening_level,-0.0111
+methadone,1,0.148,Plo-Dsh,passive_permeability,0.0373,opening_level,-0.013,time_frac,0.0119
+isocodeine,1,0.251,Plo-Dsh,passive_permeability,0.0386,time_frac,0.0169,opening_level,-0.0123
+bromocriptine,0,0.736,Pmd-Dlg,passive_permeability,0.0574,opening_level,0.0118,time_frac,-0.0115
+zidovudine,1,0.624,Pmd-Dlg,opening_level,0.0112,passive_permeability,0.0096,time_frac,-0.0071
+amprenavir,1,0.577,Pmd-Dmd,opening_level,0.009,passive_permeability,0.0066,NumHDonors,0.0028
+mchr antagonist 19,1,0.169,Plo-Dsh,passive_permeability,0.0388,time_frac,0.0141,opening_level,-0.0109
+nsc 269416,1,0.307,Plo-Dsh,time_frac,0.0161,passive_permeability,0.0128,opening_level,-0.0125
+pf-2545920,1,0.43,Pmd-Dmd,opening_level,0.0098,delivered,0.0026,damage,0.0022
+imatinib,0,0.853,Phi-Dlg,passive_permeability,0.0617,time_frac,-0.009,damage,0.0063
+tz-3,1,0.471,Pmd-Dmd,opening_level,0.0094,passive_permeability,0.0081,delivered,0.0032
+1-nonene,1,0.16,WAIT,passive_permeability,0.064,opening_level,-0.0244,time_frac,0.0188
+guanidinothiazol analogue 17 ac1lbibi -- pubmed,0,0.865,Phi-Dlg,passive_permeability,0.0615,time_frac,-0.0119,damage,0.0061
+59468-85-8,1,0.501,Pmd-Dmd,opening_level,0.0087,passive_permeability,0.007,damage,0.0026
+"2',3'-dideoxycytidine (zalcitabine)",0,0.765,Pmd-Dlg,passive_permeability,0.0556,opening_level,0.0142,time_frac,-0.0109
+kcl-440,1,0.442,Pmd-Dmd,opening_level,0.0095,passive_permeability,0.0073,delivered,0.0032
+nan,0,0.947,Phi-Dlg,passive_permeability,0.0583,time_frac,-0.0117,damage,0.0071
+mchr antagonist 8,1,0.454,Pmd-Dmd,opening_level,0.0083,passive_permeability,0.0069,delivered,0.0023
+fluvoxamine,1,0.18,Plo-Dsh,passive_permeability,0.0386,time_frac,0.0128,opening_level,-0.0112
+itraconazole,1,0.6,Pmd-Dlg,passive_permeability,0.012,opening_level,0.0118,time_frac,-0.0111
+pfizer compound 21,1,0.163,Plo-Dsh,passive_permeability,0.0371,time_frac,0.0133,opening_level,-0.0126
+3-bromocytisine,1,0.427,Pmd-Dmd,opening_level,0.0095,delivered,0.003,damage,0.0025
+antibiotic mx 2,1,0.248,Plo-Dsh,passive_permeability,0.039,time_frac,0.0149,opening_level,-0.0101
+105601-20-5,1,0.154,Plo-Dsh,passive_permeability,0.0373,time_frac,0.0185,opening_level,-0.0121
+promethazine,1,0.03,WAIT,passive_permeability,0.0664,opening_level,-0.0237,damage,-0.0129
+tert-butylbenzene,1,0.286,Plo-Dsh,passive_permeability,0.0406,time_frac,0.0138,opening_level,-0.0134
+ar-1d9859,1,0.321,Plo-Dmd,passive_permeability,0.0107,opening_level,-0.007,damage,-0.0035
+acetaminophen (p-acetamidophenol),1,0.501,Pmd-Dmd,opening_level,0.0091,passive_permeability,0.0071,delivered,0.0027
+sesamol,1,0.424,Pmd-Dmd,opening_level,0.0092,damage,0.0028,NumHDonors,-0.0027
+cyclobarbital,1,0.501,Pmd-Dmd,opening_level,0.0084,passive_permeability,0.007,delivered,0.0026
+jhw 007,1,0.195,Plo-Dsh,passive_permeability,0.0369,time_frac,0.0164,opening_level,-0.0119
+compound 5,0,0.771,Pmd-Dlg,passive_permeability,0.0579,time_frac,-0.0116,damage,0.0109
+schembl4036207,1,0.477,Pmd-Dmd,opening_level,0.0086,passive_permeability,0.0064,delivered,0.0027
+s-licarbizine,1,0.586,Pmd-Dlg,time_frac,-0.0145,passive_permeability,0.0111,opening_level,0.0111
+decane,1,0.216,Plo-Dmd,passive_permeability,0.0225,opening_level,-0.0056,TPSA,-0.0023
+y17,1,0.448,Pmd-Dmd,opening_level,0.008,passive_permeability,0.0074,delivered,0.0028
+bromocriptine,1,0.586,Pmd-Dmd,opening_level,0.0078,passive_permeability,0.0071,delivered,0.0031
+"n-hexyl-2,2-diphenylacetamide",1,0.195,Plo-Dsh,passive_permeability,0.0386,time_frac,0.0165,opening_level,-0.0104
+norverapamil,1,0.6,Pmd-Dmd,opening_level,0.0084,passive_permeability,0.0073,delivered,0.0027
+cimetidine (y-g1),0,0.824,Phi-Dlg,passive_permeability,0.0586,time_frac,-0.0117,damage,0.0089
+nsc 350386,1,0.333,Plo-Dsh,time_frac,0.0168,passive_permeability,0.0129,opening_level,-0.0106
+vincristine,0,0.715,Pmd-Dlg,passive_permeability,0.055,damage,0.0107,time_frac,-0.0103
+84379-13-5,1,0.439,Pmd-Dmd,opening_level,0.0091,delivered,0.0027,damage,0.0021
+schembl8717354,1,0.562,Pmd-Dmd,opening_level,0.0087,passive_permeability,0.0077,MolWt,-0.0024
+zinc27644005,0,0.783,Phi-Dlg,passive_permeability,0.0629,time_frac,-0.0127,damage,0.0077
+chembl476108,1,0.01,WAIT,passive_permeability,0.0617,opening_level,-0.0233,time_frac,0.0163
+"1,3-dimethyl-2-(2-methylphenylimino)imidazolidine",0,0.821,Phi-Dlg,passive_permeability,0.0601,time_frac,-0.012,damage,0.008
+bunitrolol,1,0.301,Plo-Dsh,time_frac,0.0174,passive_permeability,0.0131,opening_level,-0.012
+schembl5869149,1,0.501,Pmd-Dmd,opening_level,0.0089,passive_permeability,0.008,damage,0.0029
+northioridazine,1,0.192,Plo-Dsh,passive_permeability,0.0376,time_frac,0.0149,opening_level,-0.0124
+sertraline,1,0.01,WAIT,passive_permeability,0.0701,opening_level,-0.0222,time_frac,0.0168
+(r)-pentobarbital,1,0.377,Pmd-Dmd,opening_level,0.0092,delivered,0.0029,NumHDonors,0.0023
+b-049,1,0.609,Pmd-Dmd,opening_level,0.0092,passive_permeability,0.0073,damage,0.0026
+progesterone,1,0.442,Pmd-Dmd,opening_level,0.0093,passive_permeability,0.007,NumHDonors,-0.003
+chembl88330,1,0.148,Plo-Dsh,passive_permeability,0.0362,time_frac,0.0166,opening_level,-0.0129
+"4-iodo-n,n'-isopropyl-m- xylenediamine",1,0.224,Plo-Dsh,passive_permeability,0.0385,time_frac,0.0136,opening_level,-0.0135
+apaxifylline,0,0.824,Phi-Dlg,passive_permeability,0.0592,time_frac,-0.0107,damage,0.0093
+miloxacin,1,0.683,Pmd-Dlg,passive_permeability,0.0549,time_frac,-0.0146,opening_level,0.014
+clioquinol,0,0.99,Phi-Dlg,passive_permeability,0.0583,time_frac,-0.0113,damage,0.0073
+nelfinavir,1,0.686,Pmd-Dmd,opening_level,0.0095,passive_permeability,0.0073,MolWt,-0.0037
+156154-71-1,1,0.706,Pmd-Dlg,passive_permeability,0.0537,damage,0.0113,opening_level,0.0112
+promazine,1,0.051,WAIT,passive_permeability,0.0628,opening_level,-0.0216,damage,-0.0143
+"n-[3-hydroxy-5-[[3-methyl-2-[[[methyl-[(2-propan-2-yl-4-thiazolyl)methyl]amino]-oxomethyl]amino]-1-oxobutyl]amino]-1,6-diphenylhexan-2-yl]carbamic acid 5-thiazolylmethyl ester",1,0.618,Pmd-Dmd,opening_level,0.0082,passive_permeability,0.0069,NumHDonors,0.0029
+theophylline,1,0.501,Pmd-Dmd,opening_level,0.0094,passive_permeability,0.0065,NumHDonors,-0.0032
+metoclopramide,1,0.148,Plo-Dsh,passive_permeability,0.0388,time_frac,0.0136,opening_level,-0.0123
+chembl358151,1,0.492,Pmd-Dmd,opening_level,0.0088,passive_permeability,0.0065,delivered,0.0033
+diphenhydramine,1,0.03,WAIT,passive_permeability,0.064,opening_level,-0.0235,time_frac,0.0161
+schembl7050625,1,0.107,WAIT,passive_permeability,0.0663,opening_level,-0.0236,damage,-0.0167
+(z) fluvoxamine,1,0.18,Plo-Dsh,passive_permeability,0.0383,time_frac,0.0149,opening_level,-0.0133
+dm-44,1,0.706,Pmd-Dlg,passive_permeability,0.0551,opening_level,0.0136,time_frac,-0.0135
+saquinavir,1,0.692,Pmd-Dmd,opening_level,0.009,passive_permeability,0.0063,damage,0.0028
+fexofenadine (allegra),1,0.706,Pmd-Dmd,opening_level,0.0086,passive_permeability,0.0068,NumHDonors,0.0041
+lubeluzole,1,0.239,Plo-Dsh,passive_permeability,0.039,time_frac,0.0137,opening_level,-0.0123
+liarozole,1,0.706,Pmd-Dlg,passive_permeability,0.0564,opening_level,0.0141,time_frac,-0.0099

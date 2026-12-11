@@ -1,0 +1,43 @@
+======================================================================
+STEP 5  |  LIME explanations of the DDQN policy
+======================================================================
+-> collecting background state distribution ...
+-> explaining the opening decision for 198 held-out molecules ...
+   50/198
+   100/198
+   150/198
+-> building case studies ...
+
+--- GLOBAL LIME FEATURE IMPORTANCE (opening decision) ---------
+                      mean_abs_weight  mean_signed_weight    n
+feature                                                       
+passive_permeability           0.0287              0.0287  198
+opening_level                  0.0108             -0.0003  198
+time_frac                      0.0085              0.0032  198
+damage                         0.0066             -0.0006  198
+delivered                      0.0039             -0.0005  198
+NumHDonors                     0.0021              0.0006  198
+TPSA                           0.0017              0.0006  198
+NumRotatableBonds              0.0014              0.0001  198
+NumHAcceptors                  0.0013              0.0003  198
+MolWt                          0.0011              0.0001  198
+MolLogP                        0.0011             -0.0000  198
+last_pressure                  0.0008              0.0001  198
+
+--- action distribution over explained molecules ---------------
+chosen_action
+Pmd-Dmd    73
+Plo-Dsh    55
+Pmd-Dlg    28
+WAIT       18
+Phi-Dlg    18
+Plo-Dmd     6
+
+--- most frequent top-1 driver --------------------------------
+top1_feature
+passive_permeability    105
+opening_level            77
+time_frac                15
+damage                    1
+
+-> LIME outputs written to /home/claude/BBB_DDQN_LIME/results

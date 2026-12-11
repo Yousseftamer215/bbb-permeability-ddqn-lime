@@ -1,0 +1,9 @@
+# Blood-Brain Barrier (BBB) Permeability Enhancement for CNS Drug Design
+# Using DDQN and LIME  --  Python 3.10+
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+scikit-learn>=1.3
+torch>=2.0
+rdkit>=2023.3.1
+lime>=0.2.0.1
